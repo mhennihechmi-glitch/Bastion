@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: |cffffd25aBastion|r
+## Notes: <Bastion> raid companion: your own assignments, warnings and escape calls, the loot roll window, and soft reserves (browse ICC and Ruby Sanctum, reserve with one click, see everyone's).
+## Version: 1.2.2
+## SavedVariables: BastionDB
+
+Core.lua
+UI.lua
+Roll.lua
+Data\Loot.lua
+Hub.lua
